@@ -1,0 +1,29 @@
+# Git
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Obsidian local (do not ship personal workspaces)
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/graph.json
+**/.obsidian/cache/
+
+# Release working notes (local only)
+_release/
+*.backup-*
+
+# Editors
+.vscode/
+.idea/

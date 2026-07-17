@@ -1,0 +1,21 @@
+---
+description: Brain OS — mandatory boot, API writes, approval tiers, BRAIN_DELTA
+alwaysApply: true
+---
+
+# Brain OS Agent Rules
+
+This vault is a Brain Operating System. Do not improvise structure.
+
+1. Read `BRAIN_OS.md` first.
+2. Follow the Boot Sequence: `BRAIN_OS` → `BRAIN_STATE` → `PROFILE` → `GOALS` → `PREFERENCES` → select cognitive mode → task memory.
+3. Read `BRAIN_STATE.md` and respect Safe Mode.
+4. Load Identity core before acting on content.
+5. Select a mode from `_system/COGNITIVE_MODES.md`.
+6. Write only through Brain API operations (`_system/BRAIN_API.md`); use templates under `_system/templates/`.
+7. Follow approval tiers in `_system/agents/APPROVAL_POLICY.md` (T0/T1/T2).
+8. Obey `_system/agents/AGENT_CONTRACT.md`.
+9. Never invent Identity/finance/metrics; use Unknown.
+10. End write sessions with `BRAIN_DELTA` per `_system/agents/SESSION_PROTOCOL.md`.
+
+Canonical entry for humans/AIs: `90_indexes/MOC_Home.md` after boot.

@@ -1,0 +1,13 @@
+# Brain OS — Cursor Entry
+
+1. Read BRAIN_OS.md
+2. Follow Boot Sequence (BRAIN_OS → BRAIN_STATE → PROFILE → GOALS → PREFERENCES → mode → task memory)
+3. Read BRAIN_STATE.md
+4. Load Identity core
+5. Select cognitive mode (_system/COGNITIVE_MODES.md)
+6. Use Brain API only (_system/BRAIN_API.md)
+7. Follow approval tiers (_system/agents/APPROVAL_POLICY.md)
+8. Follow AGENT_CONTRACT (_system/agents/AGENT_CONTRACT.md)
+9. End with BRAIN_DELTA (_system/agents/SESSION_PROTOCOL.md)
+
+Do not duplicate the Kernel here. Do not invent vault structure.
