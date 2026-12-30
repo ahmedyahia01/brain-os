@@ -63,6 +63,10 @@ chmod +x install.sh verify-installation.sh
 
 See [docs/INSTALL_WITH_AI.md](docs/INSTALL_WITH_AI.md) and [`prompts/AI_INSTALLER_PROMPT.md`](prompts/AI_INSTALLER_PROMPT.md).
 
+## MCP bridge (developer preview)
+
+The optional [Brain OS MCP server](mcp_server/README.md) adds scoped Arabic/English note search, bounded retrieval, and a human-reviewed capture queue using local stdio. It is read-only by default and never rewrites canonical notes. The existing plain-Markdown vault and installers remain unchanged.
+
 ## First-run onboarding
 
 Open `START_HERE.md` in the installed vault. Minimum questions only; everything else can stay **Unknown**.
