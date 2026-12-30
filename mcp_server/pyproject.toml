@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brain-os-mcp"
+version = "0.1.0"
+description = "Local, scoped MCP access and human-reviewed capture for Brain OS"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["mcp>=1.29,<2"]
+
+[project.scripts]
+brain-os-mcp = "brain_os_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["brain_os_mcp*"]

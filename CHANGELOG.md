@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased] — MCP 0.1.0 preview
+
+- Added local stdio MCP bridge with scoped search, note retrieval and duplicate suggestions.
+- Added opt-in local proposal queue with separate human approval to Inbox.
+- Added bilingual getting-started documentation, unit and real MCP protocol tests.
+- Existing vault structure and installers are unchanged.
+
 ## [1.0.0] — 2026-07-17
 
 ### Added
